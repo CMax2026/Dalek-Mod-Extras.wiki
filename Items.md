@@ -9,3 +9,6 @@
 
 
 **Sonic Screwdriver:** This item already exists in the base dalek mod. It has been altered to allow it to be bound to your tardis by shift right-clicking inside the tardis. You can lock/unlock the tardis with the sonic and if outside, you can shift right-click the sonic to dematerialize the tardis (inspired by the parting of the ways when the doctor uses the sonic to send the tardis and rose back to earth).
+
+
+**Stattenheim Remote:** This item already exists and allows you to summon your tardis to your location. It still does this but you must shift right-click. By right-clicking you can open a gui. You can input xyz and dim coordinates and click send coordinates to update the tardis destination. You can then click the activate handbrake button to dematerialize the tardis. Once dematerialized, you can click the same button to rematerialize the tardis at the new location.
