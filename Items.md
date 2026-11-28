@@ -1,0 +1,11 @@
+**Artron Fuel Tank:** This fuel tank functions like the original but can also charge by absorbing artron energy. To enable/disable you must shift right-click the fuel tank and the tardis must not be in flight. The charge rate can be changed in the config.
+
+
+**FE Fuel Tank:** This fuel tank functions like the original but it can also convert forge energy/redstone flux into tardis fuel. You must connect the fuel tank to an energy source (either directly or with pipes such as fluxducts). Shift right-click to enable/disable and right-click to see current energy level.
+
+
+**Vortex Manipulator:** This item already exists in the base dalek mod. It has been altered to allow travel to any dimension. Simply enter the coordinates and dimension id then click teleport! You can also add and teleport to waypoints which is the same feature from the original version. You must have charges which can be added by shift right-clicking the vortex manipulator with ender pearls in your inventory.
+
+
+
+**Sonic Screwdriver:** This item already exists in the base dalek mod. It has been altered to allow it to be bound to your tardis by shift right-clicking inside the tardis. You can lock/unlock the tardis with the sonic and if outside, you can shift right-click the sonic to dematerialize the tardis (inspired by the parting of the ways when the doctor uses the sonic to send the tardis and rose back to earth).
