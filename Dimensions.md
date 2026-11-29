@@ -1,0 +1,1 @@
+**Planet Ood:** This is the home of the Ood which naturally spawn here. It is a world covered in snow and ice with a constant snow storm.
