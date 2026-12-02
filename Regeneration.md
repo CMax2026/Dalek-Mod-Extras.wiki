@@ -1,0 +1,16 @@
+
+
+When the regeneration mod is installed the following features will be available.
+
+
+
+**Tardis Damage:** When regenerating inside a tardis it will cause damage to the tardises health. The amount of damage caused can be configured in the tardissettings config.
+
+
+**Lindos Burps/Hand Regeneration:** During the post regeneration phase you will burp lindos. The frequency and maximum energy can be configured in the regensettings config. If you have lost your hand it will regrow every burp.
+
+
+**Hand Cutting:** The base mod allows the player to cut off their hand with a sword and shift right-click. Entities with swords have a chance to do this as well but this is only possible during the post regeneration phase. Now it is possible all the time. The chance of an entity cutting off your hand can be configured and disabled. Holding a shield or sword in either hand will also protect against this.
+
+
+**Judas Poison:** This poison (first seen in the episode lets kill hitler) is the only way to truly kill a timelord. It will suppress a players ability to regenerate and when the duration runs out the player will die without regenerating. Drinking a full lindos vial will trigger regeneration though and there is a cure to the poison as well.
