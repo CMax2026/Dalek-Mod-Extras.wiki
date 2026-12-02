@@ -16,4 +16,13 @@ When the regeneration mod is installed the following features will be available.
 **Judas Poison:** This poison (first seen in the episode lets kill hitler) is the only way to truly kill a timelord. It will suppress a players ability to regenerate and when the duration runs out the player will die without regenerating. Drinking a full lindos vial will trigger regeneration though and there is a cure to the poison as well.
 
 
+**Lindos Vial Factor 4:** Created by combining 4 filled lindos vials. Drinking this vial will grant 4 regenerations.
+
+
+**Lindos Vial Full Cycle:** Created by combining 4 filled lindos factor 4 vials. Drinking this vial will grant a full cycle of 12 regenerations.
+
+
+
+
+
 **Chameleon Arch:** The arch has been slightly altered so that it leaves your skin as is instead of reverting it to your default.
