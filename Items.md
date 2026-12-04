@@ -14,4 +14,7 @@
 **Stattenheim Remote:** This item already exists and allows you to summon your tardis to your location. It still does this but you must shift right-click. By right-clicking you can open a gui. You can input xyz and dim coordinates and click send coordinates to update the tardis destination. You can then click the activate handbrake button to dematerialize the tardis. Once dematerialized, you can click the same button to rematerialize the tardis at the new location.
 
 
+**Judas Poison Cure:** This is the only way to cure the effects of the judas poison without having to regenerate.
+
+
 **Fast Return Lever:** This lever will load the tardises previous destination when right-clicked. If shift right-clicked it will load the tardises current location.
