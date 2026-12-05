@@ -11,3 +11,6 @@
 
 
 **Prehistory Earth:** This is the Earth as it was thousands of years ago. It is an underdeveloped land with little to no structures. Primitive caveman live here and they can be less than friendly to outsiders!
+
+
+**Planet Karn:** The sister planet of gallifrey. It's a barren world with no natural life. An offshoot group of timelords live here and guard the eternal flame.
