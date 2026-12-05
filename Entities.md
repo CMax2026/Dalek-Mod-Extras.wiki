@@ -4,3 +4,6 @@
 
 
 **Spiridon Native:** Humanoid aliens found on spiridon that can turn invisible when threatened.
+
+
+**Caveman:** Ancient humans who live in tribes and hunt their food. Neutral but can be hostile when threatened and they do not fight alone!
