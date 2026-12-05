@@ -18,3 +18,6 @@ All ships are equipped with air generators and a warpdrive. This means they can 
 
 
 **Titanic:** This ship is based on the titanic from the voyage of the damned. Host spawn aboard this ship along with villagers and potential loot. This ship spawns in space.
+
+
+**Space Station Nerva:** This station is based on the 4th doctor story the ark in space. Humans live here in hibernation but be careful as its rumoured that the Wirrn invaded this station.
