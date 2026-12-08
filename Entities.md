@@ -7,3 +7,6 @@
 
 
 **Caveman:** Ancient humans who live in tribes and hunt their food. Neutral but can be hostile when threatened and they do not fight alone!
+
+
+**Timelord Follower:** Just like the base timelord entity but this version can follow/stay/move freely like mca villagers.
