@@ -21,3 +21,6 @@ All ships are equipped with air generators and a warpdrive. This means they can 
 
 
 **Space Station Nerva:** This station is based on the 4th doctor story the ark in space. Humans live here in hibernation but be careful as its rumoured that the Wirrn invaded this station.
+
+
+**Arcadia:** This is gallifrey's second city that spawns at 10000 90 -10000.
