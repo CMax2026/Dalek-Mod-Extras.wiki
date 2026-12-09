@@ -18,3 +18,15 @@
 
 
 **Fast Return Lever:** This lever will load the tardises previous destination when right-clicked. If shift right-clicked it will load the tardises current location.
+
+
+**Gravity Lever:** This lever will enable/disable the tardis gravity.
+
+
+**Shields Button:** This button enables/disables the tardis forcefield.
+
+
+**Hads Button:** This button enables/disables the tardis hads.
+
+
+**Cloak Button:** This button enables/disables the tardis cloak.
