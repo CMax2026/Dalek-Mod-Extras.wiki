@@ -4,7 +4,7 @@ When the regeneration mod is installed the following features will be available.
 
 
 
-**Tardis Damage:** When regenerating inside a tardis it will cause damage to the tardises health. The amount of damage caused can be configured in the tardissettings config.
+**Tardis Damage:** When regenerating inside a tardis it will cause damage to the tardises health. The amount of damage caused can be configured in the tardissettings config. Only fiery regenerations cause damage. Hartnell regenerations will leave the tardis unharmed.
 
 
 **Lindos Burps/Hand Regeneration:** During the post regeneration phase you will burp lindos. The frequency and maximum energy can be configured in the regensettings config. If you have lost your hand it will regrow every burp.
