@@ -13,4 +13,7 @@
 **Prehistory Earth:** This is the Earth as it was thousands of years ago. It is an underdeveloped land with little to no structures. Primitive caveman live here and they can be less than friendly to outsiders!
 
 
+**Gallifrey Time war:** The legendary war between the daleks and the timelords. Daleks spawn here in waves every minute by default as well as dalek ships. Arcadia and the barn spawn here as well but beware you don't get stuck in the the timelock!
+
+
 **Planet Karn:** The sister planet of gallifrey. It's a barren world with no natural life. An offshoot group of timelords live here and guard the eternal flame.
