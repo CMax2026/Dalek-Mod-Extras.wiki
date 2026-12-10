@@ -29,4 +29,7 @@
 **Hads Button:** This button enables/disables the tardis hads.
 
 
+**Timelock:** This device can be used to seal away the timewar with shift right-click. This will remove the timewar from the tardis flight gui effectively preventing tardis travel to this period. right-click the timelock to remove it and readd the timewar to the tardis.
+
+
 **Cloak Button:** This button enables/disables the tardis cloak.
