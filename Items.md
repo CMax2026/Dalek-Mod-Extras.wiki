@@ -4,6 +4,12 @@
 **FE Fuel Tank:** This fuel tank functions like the original but it can also convert forge energy/redstone flux into tardis fuel. You must connect the fuel tank to an energy source (either directly or with pipes such as fluxducts). Shift right-click to enable/disable and right-click to see current energy level.
 
 
+**FE Fuel Tank Output:** This fuel tank is the opposite of the FE Fuel Tank. It will drain tardis fuel and output FE/RF so long as you're inside a tardis.
+
+
+**Eye of Harmony:** This fuel tank is the pinnacle of timelord engineering. It contains a collapsing star suspended in time to output unlimited FE/RF.
+
+
 **Vortex Manipulator:** This item already exists in the base dalek mod. It has been altered to allow travel to any dimension. Simply enter the coordinates and dimension id then click teleport! You can also add and teleport to waypoints which is the same feature from the original version. You must have charges which can be added by shift right-clicking the vortex manipulator with ender pearls in your inventory.
 
 
