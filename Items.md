@@ -8,6 +8,10 @@
 
 
 
+**Vortex Manipulator Timelock Upgraded:** This is an upgraded version of the vortex manipulator that is capable of travelling to timelocked dimensions.
+
+
+
 **Sonic Screwdriver:** This item already exists in the base dalek mod. It has been altered to allow it to be bound to your tardis by shift right-clicking inside the tardis. You can lock/unlock the tardis with the sonic and if outside, you can shift right-click the sonic to dematerialize the tardis (inspired by the parting of the ways when the doctor uses the sonic to send the tardis and rose back to earth).
 
 
@@ -30,6 +34,9 @@
 
 
 **Timelock:** This device can be used to seal away the timewar with shift right-click. This will remove the timewar from the tardis flight gui effectively preventing tardis travel to this period. right-click the timelock to remove it and readd the timewar to the tardis.
+
+
+Eye of Harmony: This fuel tank contains a star suspended in time and will provide unlimited FE/RF.
 
 
 **Cloak Button:** This button enables/disables the tardis cloak.
