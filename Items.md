@@ -36,7 +36,10 @@
 **Timelock:** This device can be used to seal away the timewar with shift right-click. This will remove the timewar from the tardis flight gui effectively preventing tardis travel to this period. right-click the timelock to remove it and readd the timewar to the tardis.
 
 
-Eye of Harmony: This fuel tank contains a star suspended in time and will provide unlimited FE/RF.
+**Eye of Harmony**: This fuel tank contains a star suspended in time and will provide unlimited FE/RF.
+
+
+**Entity Fob watch:** This item can be used to see how many regenerations a timelord/karn sister/shobogan has left. Simply left click the entity with the fob watch to find out. 
 
 
 **Cloak Button:** This button enables/disables the tardis cloak.
