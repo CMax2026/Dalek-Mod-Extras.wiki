@@ -15,4 +15,7 @@
 **Sister of Karn Follower:** Descended from the shobogan like the timelords, these sisters moved to karn to guard the eternal flame. Like timelords they can regenerate but only once unless given more via left clicking them with a potion of elixir of life. They can follow/stay/move freely.
 
 
+**The Master:** A renegade time lord who seeks chaos and destruction. He has multiple faces and will frequently visit to cause chaos.
+
+
 **Shobogan Steve and Alex:** These are the original inhabitants of gallifrey that live out in the drylands. They have the potential for regeneration but do not naturally spawn with this gift.
