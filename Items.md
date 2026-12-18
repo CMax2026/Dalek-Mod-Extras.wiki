@@ -10,6 +10,9 @@
 **Eye of Harmony:** This fuel tank is the pinnacle of timelord engineering. It contains a collapsing star suspended in time to output unlimited FE/RF.
 
 
+**Tractor Beam Block:** This block when shift right-clicked will emit a beam downwards and such up any entities it finds. It will also such up sand, gravel, police box mod blocks and tardises.
+
+
 **Vortex Manipulator:** This item already exists in the base dalek mod. It has been altered to allow travel to any dimension. Simply enter the coordinates and dimension id then click teleport! You can also add and teleport to waypoints which is the same feature from the original version. You must have charges which can be added by shift right-clicking the vortex manipulator with ender pearls in your inventory.
 
 
@@ -45,7 +48,7 @@
 **Eye of Harmony**: This fuel tank contains a star suspended in time and will provide unlimited FE/RF.
 
 
-**Entity Fob watch:** This item can be used to see how many regenerations a timelord/karn sister/shobogan has left. Simply left click the entity with the fob watch to find out. 
+**Entity Fob watch:** This item can be used like a normal fob watch. Right-click to absorb the stored regenerations and shift right-click to store regenerations. You can take regenerations from timelord/shobogan/bigeneration clones be left-clicking them with the fob watch and you can give stored regenerations with shift left-click.
 
 
 **Cloak Button:** This button enables/disables the tardis cloak.
