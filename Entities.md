@@ -9,7 +9,7 @@
 **Caveman:** Ancient humans who live in tribes and hunt their food. Neutral but can be hostile when threatened and they do not fight alone!
 
 
-**Timelord Follower:** Just like the base timelord entity but this version can follow/stay/move freely like mca villagers. There are 4 versions, red robed, gold robed, blue robed, and guard.
+**Timelord Follower:** Just like the base timelord entity but this version can follow/stay/move freely like mca villagers. When killed they will regenerate and change their appearance.
 
 
 **Sister of Karn Follower:** Descended from the shobogan like the timelords, these sisters moved to karn to guard the eternal flame. Like timelords they can regenerate but only once unless given more via left clicking them with a potion of elixir of life. They can follow/stay/move freely.
