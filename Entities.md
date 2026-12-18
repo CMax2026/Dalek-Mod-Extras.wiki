@@ -18,4 +18,7 @@
 **The Master:** A renegade time lord who seeks chaos and destruction. He has multiple faces and will frequently visit to cause chaos.
 
 
+**Meta Crisis/Bi-generation Clone:** A copy of a timelord created via meta-crisis or bi-generation. If created via meta crisis the clone will have 0 regenerations and if created via bi-generation it will have the same amount as the player.
+
+
 **Shobogan Steve and Alex:** These are the original inhabitants of gallifrey that live out in the drylands. They have the potential for regeneration but do not naturally spawn with this gift.
