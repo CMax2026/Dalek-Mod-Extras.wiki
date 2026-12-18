@@ -25,4 +25,10 @@ When the regeneration mod is installed the following features will be available.
 **Lindos Vial Infinite:** created by surrounding a nether star with 8 lindos vial full cycle that have been filled with lindos and water. Drinking this will grant the timeless child's power of infinite regenerations. The only way to remove infinite regenerations is with the chameleon arch. They can also be regained with the chameleon arch.
 
 
-**Chameleon Arch:** The arch has been slightly altered so that it leaves your skin as is instead of reverting it to your default.
+**Chameleon Arch:** A new config has been added to disable/enable skin changing. If disabled then the arch will not change your skin, only your regeneration count and personality.
+
+
+**Meta-Crisis:** If you store a hand inside a bio-container and it has at least 100 lindos you can shift right-click the bio-container to absorb the energy and create a meta-crisis clone.
+
+
+**Bi-generation:** Two versions that can be changed in the config. The first version causes the player to change their skin and at the end of the regeneration spawn the previous version. The second version: you keep your skin and spawn the next incarnation. To enable bi-generation open the regeneration tab and click skin settings. Once in skin settings click the Bigen button to enable and click the Regen button to disable. 
