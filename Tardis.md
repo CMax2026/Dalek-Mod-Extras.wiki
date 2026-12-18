@@ -10,6 +10,9 @@ New Circuits have been added to the tardis.
 **Chameleon Circuit:** This circuit is required to change the tardis exterior. Even if you have unlocked every exterior, you won't be able to change it without this circuit.
 
 
-**Navigation Circuit:** This circuit is required to travel via coordinates and use waypoints. Without it you will only be able to travel via the randomiser/flight panel.
+**Navigation Circuit:** This circuit is required to travel via coordinates. Without it you will only be able to travel via the randomiser/flight panel/waypoints.
+
+
+**Memory Circuit:** This circuit is required to store/add/use waypoints.
 
 
